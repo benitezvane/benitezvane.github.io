@@ -104,3 +104,4 @@ footer a:hover {
     font-size: 17px;
   }
 }
+/* Portfolio styles - updated */
